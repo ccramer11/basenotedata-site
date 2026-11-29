@@ -32,6 +32,9 @@ Base Note Data (basenotedata.com) is a marketing analytics consultancy. It is no
 ## Blog
 
 - [Blog](https://basenotedata.com/blog/): Short posts by Chelsea Cramer on marketing measurement.
+- [How do you measure Black Friday marketing performance?](https://basenotedata.com/blog/how-to-measure-black-friday-marketing-performance): How to measure Black Friday performance: the metrics to track, how to set a baseline, a worked profit example and what to do the week after.
+- [How to measure incrementality for Black Friday and Cyber Monday](https://basenotedata.com/blog/black-friday-cyber-monday-incrementality): How to run holdout, geo and conversion lift tests for Black Friday and Cyber Monday, size them, read the results and what to do without a holdout.
+- [MMM vs. incrementality vs. attribution: which should you use for Black Friday?](https://basenotedata.com/blog/black-friday-mmm-incrementality-attribution): What attribution, incrementality testing and marketing mix modeling can each tell you about Black Friday, and what to do when they disagree.
 - [Incrementality testing across ad platforms: an overview](https://basenotedata.com/blog/incrementality-testing-ad-platforms): How Meta, Google, TikTok, Amazon, Pinterest and Snapchat run incrementality tests, compared side by side, with what each one reports and where it falls short.
 - [How Meta's Conversion Lift works](https://basenotedata.com/blog/meta-conversion-lift): How Meta's Conversion Lift test splits your audience, what you need to run one, what the results mean, and why 2026's attribution changes make it more useful.
 - [How Google's Conversion Lift works](https://basenotedata.com/blog/google-conversion-lift): How Google Ads Conversion Lift works, user-based versus geo-based studies, the requirements, the November 2026 data rules, and how to read Bayesian results.
