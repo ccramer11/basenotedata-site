@@ -145,6 +145,8 @@
     margin:18px 0 26px;
   }
   .hero-grid h1 em{font-style:italic;color:var(--amber);}
+  .availability{display:flex;width:fit-content;align-items:center;gap:10px;margin:0 0 22px;padding:8px 14px;border:1px solid var(--amber);border-radius:999px;font-size:14px;font-weight:500;color:var(--parchment-text);}
+  .availability::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber);flex:none;}
   .hero-sub{font-size:17px;color:var(--muted-on-ink);max-width:46ch;margin-bottom:34px;}
   .proof{margin-top:44px;padding-top:22px;border-top:1px solid var(--hairline-ink);}
   .proof .eyebrow{color:var(--muted-on-ink);font-size:11px;}
@@ -394,6 +396,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
+      <p class="availability">Immediate availability for new projects</p>
       <p class="eyebrow">Marketing analytics &amp; measurement consultant · New York City</p>
       <h1>Know which marketing dollars are <em>actually working.</em></h1>
       <p class="hero-sub">I'm Chelsea Cramer, an independent marketing measurement consultant. I help heads of growth and marketing separate what looks like impact from what is impact, and decide where the next dollar should go, with measurement built to survive a CFO's scrutiny.</p>
