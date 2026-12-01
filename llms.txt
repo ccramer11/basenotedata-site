@@ -32,6 +32,7 @@ Base Note Data (basenotedata.com) is a marketing analytics consultancy. It is no
 ## Blog
 
 - [Blog](https://basenotedata.com/blog/): Short posts by Chelsea Cramer on marketing measurement.
+- [The Trade Desk's Open Measurement: what it is, and the pros and cons](https://basenotedata.com/blog/trade-desk-open-measurement): The Trade Desk launched free Open Measurement in December 2026. What it does, what it gets right, where it falls short, and how to use it alongside holdout tests and MMM.
 - [How to hire an independent marketing measurement consultant](https://basenotedata.com/blog/independent-marketing-measurement-consultant): When to bring in an independent measurement consultant instead of an agency or tool, what to ask, and what the first month of media spend ROI work should deliver.
 - [CTV incrementality testing: which platforms build it in, and how to design your test](https://basenotedata.com/blog/ctv-incrementality-testing-platforms): How MNTN, tvScientific, Vibe, Moloco and Roku describe their CTV incrementality testing, what to ask each one, and a test design for proving CTV as an acquisition channel.
 - [An enterprise paid media scorecard that goes beyond platform metrics](https://basenotedata.com/blog/enterprise-paid-media-scorecard): A weighted scorecard for judging paid media and agency performance on business outcomes, plus the checks to run before you combine agency reports across markets.
