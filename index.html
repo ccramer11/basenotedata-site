@@ -77,22 +77,22 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#241B24;
-    --ink-soft:#2E222E;
-    --parchment:#F5EAE1;
-    --parchment-soft:#EDDDD1;
-    --clay:#A8536A;
-    --amber:#D3987E;
-    --sage:#8A7484;
-    --ink-text:#2E2230;
-    --parchment-text:#F3E6DE;
-    --muted-on-ink:#A8919E;
-    --muted-on-parchment:#7A6670;
-    --hairline-ink:rgba(243,230,222,0.14);
-    --hairline-parchment:rgba(46,34,48,0.14);
+    --ink:#FFF8EF;
+    --ink-soft:#FFFFFF;
+    --parchment:#ECEBFD;
+    --parchment-soft:#E0DEFA;
+    --clay:#2A1FE8;
+    --amber:#C81F78;
+    --sage:#08705F;
+    --ink-text:#12104A;
+    --parchment-text:#12104A;
+    --muted-on-ink:#4A4F8A;
+    --muted-on-parchment:#4A4F8A;
+    --hairline-ink:rgba(18,16,74,0.14);
+    --hairline-parchment:rgba(18,16,74,0.14);
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
@@ -108,13 +108,13 @@
   a{color:inherit;}
   .wrap{max-width:1080px;margin:0 auto;padding:0 32px;}
   .eyebrow{
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:12px;
     letter-spacing:0.14em;
     text-transform:uppercase;
     color:var(--amber);
   }
-  h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;margin:0;}
+  h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:500;margin:0;}
   p{margin:0;}
 
   /* nav */
@@ -124,7 +124,7 @@
   }
   header.site .wrap{display:flex;align-items:center;justify-content:space-between;}
   .wordmark{
-    font-family:'Fraunces',serif;
+    font-family:'Bricolage Grotesque',sans-serif;
     font-size:18px;
     font-weight:600;
     letter-spacing:0.01em;
@@ -157,7 +157,7 @@
     display:inline-flex;
     align-items:center;
     gap:8px;
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:13px;
     letter-spacing:0.04em;
     text-transform:uppercase;
@@ -173,9 +173,9 @@
   .btn.ghost{background:transparent;color:var(--parchment-text);border-color:var(--hairline-ink);}
   .btn.ghost:hover, .btn.ghost:focus-visible{border-color:var(--amber);color:var(--amber);}
   .hero-result{font-size:15px;color:var(--muted-on-ink);max-width:46ch;margin:-14px 0 32px;padding-left:14px;border-left:2px solid var(--amber);}
-  .hero-result strong{font-family:'Fraunces',serif;font-weight:500;font-size:20px;color:var(--parchment-text);margin-right:4px;}
+  .hero-result strong{font-family:'Bricolage Grotesque',sans-serif;font-weight:500;font-size:20px;color:var(--parchment-text);margin-right:4px;}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;}
-  .work-item .answer{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber);display:block;margin-top:10px;}
+  .work-item .answer{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber);display:block;margin-top:10px;}
   .work-item h3 a{text-decoration:none;}
   .start-here{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:28px 32px;background:var(--ink-soft);border:1px solid var(--hairline-ink);border-radius:2px;}
   .start-here p{color:var(--muted-on-ink);max-width:58ch;font-size:15px;}
@@ -186,7 +186,7 @@
   .pyramid-figure{display:flex;flex-direction:column;align-items:center;}
   .pyramid-figure svg{width:100%;max-width:300px;height:auto;}
   .pyramid-caption{
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:11px;
     color:var(--muted-on-ink);
     text-align:center;
@@ -205,7 +205,7 @@
   .note-card.heart{border-color:var(--amber);}
   .note-card.base{border-color:var(--clay);}
   .note-tag{
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:12px;
     letter-spacing:0.08em;
     text-transform:uppercase;
@@ -249,7 +249,7 @@
     border-top:1px solid var(--hairline-parchment);
   }
   .credentials span{
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:12px;
     letter-spacing:0.05em;
     text-transform:uppercase;
@@ -264,7 +264,7 @@
   .direct-email{
     display:inline-block;
     margin-top:28px;
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:14px;
     color:var(--amber);
     text-decoration:none;
@@ -276,7 +276,7 @@
   .field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
   label{
     display:block;
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:11px;
     letter-spacing:0.08em;
     text-transform:uppercase;
@@ -296,13 +296,13 @@
   input:focus-visible, textarea:focus-visible{
     outline:none;
     border-color:var(--amber);
-    box-shadow:0 0 0 3px rgba(193,127,62,0.2);
+    box-shadow:0 0 0 3px rgba(200,31,120,0.2);
   }
   textarea{resize:vertical;min-height:120px;}
   button.submit{
     align-self:flex-start;
     margin-top:6px;
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:13px;
     letter-spacing:0.04em;
     text-transform:uppercase;
@@ -325,7 +325,7 @@
     display:flex;
     justify-content:space-between;
     align-items:center;
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'Inter',sans-serif;
     font-size:12px;
     color:var(--muted-on-ink);
   }
@@ -346,7 +346,7 @@
     html{scroll-behavior:auto;}
   }
   /* mobile menu */
-  .menu-toggle{display:none;background:transparent;border:1px solid var(--hairline-ink);color:var(--parchment-text);font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;padding:9px 14px;border-radius:2px;cursor:pointer;}
+  .menu-toggle{display:none;background:transparent;border:1px solid var(--hairline-ink);color:var(--parchment-text);font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;padding:9px 14px;border-radius:2px;cursor:pointer;}
   .menu-toggle:hover, .menu-toggle:focus-visible{border-color:var(--amber);color:var(--amber);}
   @media (max-width:860px){
     header.site{position:relative;z-index:20;}
@@ -359,6 +359,14 @@
   }
 </style>
 <link rel="stylesheet" href="/site-cta.css">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<style>
+  .wordmark{display:inline-flex;align-items:center;gap:0.3em;font-weight:400;font-size:20px;letter-spacing:-0.02em;white-space:nowrap;}
+  .wordmark b{font-weight:700;}
+  .wordmark svg{margin-right:4px;flex:none;}
+  h1 em,h2 em{font-style:normal;}
+  .proof img{filter:brightness(0);opacity:.55;}
+</style>
 </head>
 <body>
 <div class="nl-bar" role="region" aria-label="Newsletter signup">
@@ -377,7 +385,7 @@
 
 <header class="site">
   <div class="wrap">
-    <div class="wordmark">Base<span>·</span>Note Data</div>
+    <div class="wordmark"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect x="17" y="12" width="30" height="10" rx="5" fill="#0A9680"/><rect x="12" y="27" width="40" height="10" rx="5" fill="#E0338F"/><rect x="8" y="42" width="48" height="10" rx="5" fill="#2A1FE8"/></svg><b>Base Note</b> Data</div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="links" id="site-nav">
       <a href="#work">Services</a>
@@ -420,12 +428,12 @@
       <svg viewBox="0 0 300 280" role="img" aria-labelledby="pyramidTitle pyramidDesc">
         <title id="pyramidTitle">Marketing signal pyramid</title>
         <desc id="pyramidDesc">A triangle divided into three tiers: top notes, heart notes, and base notes, representing how quickly different marketing metrics fade or endure.</desc>
-        <polygon points="150,20 106.7,100 193.3,100" fill="#8A7484" fill-opacity="0.35" stroke="#8A7484" stroke-width="1"/>
-        <polygon points="106.7,100 193.3,100 236.7,180 63.3,180" fill="#D3987E" fill-opacity="0.55" stroke="#D3987E" stroke-width="1"/>
-        <polygon points="63.3,180 236.7,180 280,260 20,260" fill="#A8536A" stroke="#A8536A" stroke-width="1"/>
-        <text x="150" y="66" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1" fill="#F3E6DE">TOP</text>
-        <text x="150" y="146" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1" fill="#2E2230">HEART</text>
-        <text x="150" y="225" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="1" fill="#F3E6DE">BASE</text>
+        <polygon points="150,20 106.7,100 193.3,100" fill="#08705F" fill-opacity="0.35" stroke="#08705F" stroke-width="1"/>
+        <polygon points="106.7,100 193.3,100 236.7,180 63.3,180" fill="#C81F78" fill-opacity="0.55" stroke="#C81F78" stroke-width="1"/>
+        <polygon points="63.3,180 236.7,180 280,260 20,260" fill="#2A1FE8" stroke="#2A1FE8" stroke-width="1"/>
+        <text x="150" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" letter-spacing="1" fill="#12104A">TOP</text>
+        <text x="150" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="1" fill="#12104A">HEART</text>
+        <text x="150" y="225" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="1" fill="#FFFFFF">BASE</text>
       </svg>
       <p class="pyramid-caption">what fades first, and what's still there when the deal closes</p>
     </div>

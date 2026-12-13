@@ -9,23 +9,23 @@
   var ACCESS_KEY='5a32258a-c5d2-4a9b-8203-ebb6d1462fb4'; // public Web3Forms key (delivers to chelsea@basenotedata.com)
 
   var css=''+
-    '.bc-dialog{border:1px solid var(--hairline-ink,rgba(243,230,222,.14));border-radius:4px;padding:0;'+
-      'background:var(--ink,#241B24);color:var(--parchment-text,#F3E6DE);width:min(440px,calc(100vw - 32px));'+
+    '.bc-dialog{border:1px solid var(--hairline-ink,rgba(18,16,74,.14));border-radius:4px;padding:0;'+
+      'background:var(--ink,#FFF8EF);color:var(--parchment-text,#12104A);width:min(440px,calc(100vw - 32px));'+
       'font-family:Inter,sans-serif;font-size:15px;line-height:1.5;}'+
-    '.bc-dialog::backdrop{background:rgba(20,14,20,.72);}'+
+    '.bc-dialog::backdrop{background:rgba(18,16,74,.72);}'+
     '.bc-inner{padding:32px 28px 28px;position:relative;}'+
-    '.bc-eyebrow{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber,#D3987E);margin:0 0 10px;}'+
-    '.bc-title{font-family:Fraunces,serif;font-weight:500;font-size:26px;line-height:1.2;margin:0 0 8px;}'+
-    '.bc-sub{color:var(--muted-on-ink,#A8919E);margin:0 0 22px;}'+
+    '.bc-eyebrow{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber,#C81F78);margin:0 0 10px;}'+
+    '.bc-title{font-family:'Bricolage Grotesque',sans-serif;font-weight:500;font-size:26px;line-height:1.2;margin:0 0 8px;}'+
+    '.bc-sub{color:var(--muted-on-ink,#4A4F8A);margin:0 0 22px;}'+
     '.bc-form{display:flex;flex-direction:column;gap:16px;}'+
-    '.bc-form label{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-on-ink,#A8919E);margin-bottom:6px;}'+
-    '.bc-form input{width:100%;box-sizing:border-box;background:var(--ink-soft,#2E222E);border:1px solid var(--hairline-ink,rgba(243,230,222,.14));border-radius:2px;padding:12px 14px;color:var(--parchment-text,#F3E6DE);font:inherit;}'+
-    '.bc-form input:focus-visible{outline:none;border-color:var(--amber,#D3987E);box-shadow:0 0 0 3px rgba(211,152,126,.2);}'+
-    '.bc-submit{margin-top:4px;background:var(--amber,#D3987E);color:var(--ink,#241B24);border:1px solid var(--amber,#D3987E);border-radius:2px;padding:13px 20px;font:inherit;font-weight:600;cursor:pointer;}'+
-    '.bc-submit:hover,.bc-submit:focus-visible{background:transparent;color:var(--amber,#D3987E);}'+
+    '.bc-form label{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-on-ink,#4A4F8A);margin-bottom:6px;}'+
+    '.bc-form input{width:100%;box-sizing:border-box;background:var(--ink-soft,#FFFFFF);border:1px solid var(--hairline-ink,rgba(18,16,74,.14));border-radius:2px;padding:12px 14px;color:var(--parchment-text,#12104A);font:inherit;}'+
+    '.bc-form input:focus-visible{outline:none;border-color:var(--amber,#C81F78);box-shadow:0 0 0 3px rgba(200,31,120,.2);}'+
+    '.bc-submit{margin-top:4px;background:var(--amber,#C81F78);color:var(--ink,#FFF8EF);border:1px solid var(--amber,#C81F78);border-radius:2px;padding:13px 20px;font:inherit;font-weight:600;cursor:pointer;}'+
+    '.bc-submit:hover,.bc-submit:focus-visible{background:transparent;color:var(--amber,#C81F78);}'+
     '.bc-submit[disabled]{opacity:.6;cursor:wait;}'+
-    '.bc-close{position:absolute;top:12px;right:12px;background:none;border:0;color:var(--muted-on-ink,#A8919E);font-size:22px;line-height:1;padding:6px 8px;cursor:pointer;}'+
-    '.bc-close:hover,.bc-close:focus-visible{color:var(--amber,#D3987E);}'+
+    '.bc-close{position:absolute;top:12px;right:12px;background:none;border:0;color:var(--muted-on-ink,#4A4F8A);font-size:22px;line-height:1;padding:6px 8px;cursor:pointer;}'+
+    '.bc-close:hover,.bc-close:focus-visible{color:var(--amber,#C81F78);}'+
     '.bc-honey{position:absolute;left:-9999px;}';
 
   var dialog, form, bookingUrl='';
